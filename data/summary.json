@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026年12月08日",
+  "updated_at": "2026年12月11日",
   "rows": [
     {
       "city": "大津市",
@@ -33,23 +33,73 @@
     },
     {
       "city": "大津市",
-      "facility": "放課後等デイサービス あそびばJamの児童指導員/指導員求人（正職員）",
+      "facility": "放課後等デイサービスまるさんかくしかくの放課後等デイサービススタッフ求人",
       "role": "児発管",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 200000,
+      "pay_max": 250000,
+      "source_url": "https://job-medley.com/apl/1306375/"
+    },
+    {
+      "city": "大津市",
+      "facility": "放課後等デイサービスまるさんかくしかくぜぜの児童指導員/指導員求人（正職員）",
+      "role": "児発管",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 220000,
+      "pay_max": 250000,
+      "source_url": "https://job-medley.com/apl/1659663/"
+    },
+    {
+      "city": "大津市",
+      "facility": "放課後等ディサービスウィズ・ユー大津堅田の児童指導員/指導員求人（正職員）",
+      "role": "児童指導員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 200000,
+      "pay_max": 240000,
+      "source_url": "https://job-medley.com/apl/1790886/"
+    },
+    {
+      "city": "大津市",
+      "facility": "放課後等デイサービス シーズステップの児童指導員/指導員求人（正職員）",
+      "role": "児童指導員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 215000,
+      "pay_max": 250000,
+      "source_url": "https://job-medley.com/apl/1455877/"
+    },
+    {
+      "city": "大津市",
+      "facility": "放課後等デイサービス シーズステップ 2nd BASE【2026年04月オープン】の児童指導員/指導員求人（正職員）",
+      "role": "児童指導員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 215000,
+      "pay_max": 250000,
+      "source_url": "https://job-medley.com/apl/1555861/"
+    },
+    {
+      "city": "大津市",
+      "facility": "放課後等デイサービスセンターこころねくろづの児童指導員求人",
+      "role": "児童指導員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 210000,
+      "pay_max": 210000,
+      "source_url": "https://job-medley.com/apl/1237277/"
+    },
+    {
+      "city": "大津市",
+      "facility": "放課後等デイサービス あそびばJamの児童指導員/指導員求人（正職員）",
+      "role": "児童指導員",
       "employment": "正職員",
       "pay_type": "月給",
       "pay_min": 220000,
       "pay_max": 260000,
       "source_url": "https://job-medley.com/apl/947458/"
-    },
-    {
-      "city": "大津市",
-      "facility": "放課後等ディサービスウィズ・ユー大津堅田の児童指導員/指導員求人（正職員）",
-      "role": "児発管",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 210000,
-      "pay_max": 240000,
-      "source_url": "https://job-medley.com/apl/1125757/"
     },
     {
       "city": "大津市",
@@ -113,53 +163,53 @@
     },
     {
       "city": "大津市",
-      "facility": "放課後等デイサービスまるさんかくしかくの放課後等デイサービススタッフ求人",
+      "facility": "放課後等デイサービスまるさんかくしかくの児童指導員求人",
       "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 200000,
-      "pay_max": 250000,
-      "source_url": "https://job-medley.com/apl/1306375/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1136,
+      "pay_max": 1500,
+      "source_url": "https://job-medley.com/apl/1411727/"
     },
     {
       "city": "大津市",
-      "facility": "放課後等デイサービスまるさんかくしかくぜぜの児童指導員/指導員求人（正職員）",
+      "facility": "放課後等デイサービスまるさんかくしかくぜぜの児童指導員/指導員求人（パート・バイト）",
       "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 220000,
-      "pay_max": 250000,
-      "source_url": "https://job-medley.com/apl/1659663/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1200,
+      "pay_max": 1500,
+      "source_url": "https://job-medley.com/apl/1659675/"
     },
     {
       "city": "大津市",
-      "facility": "放課後等デイサービス シーズステップの児童指導員/指導員求人（正職員）",
+      "facility": "放課後等デイサービス シーズステップ 2nd BASE【2026年04月オープン】の児童指導員/指導員求人（パート・バイト）",
       "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 215000,
-      "pay_max": 250000,
-      "source_url": "https://job-medley.com/apl/1455877/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1136,
+      "pay_max": 1300,
+      "source_url": "https://job-medley.com/apl/1557909/"
     },
     {
       "city": "大津市",
-      "facility": "放課後等デイサービス シーズステップ 2nd BASE【2026年04月オープン】の児童指導員/指導員求人（正職員）",
+      "facility": "放課後等デイサービス シーズステップの児童指導員/指導員求人（パート・バイト）",
       "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 215000,
-      "pay_max": 250000,
-      "source_url": "https://job-medley.com/apl/1555861/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1136,
+      "pay_max": 1300,
+      "source_url": "https://job-medley.com/apl/1071765/"
     },
     {
       "city": "大津市",
-      "facility": "放課後等デイサービスセンターこころねくろづの児童指導員求人",
+      "facility": "放課後等デイサービスセンターこころねくろづの児童指導員/指導員求人（パート・バイト）",
       "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 210000,
-      "pay_max": 210000,
-      "source_url": "https://job-medley.com/apl/1237277/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1200,
+      "pay_max": 1200,
+      "source_url": "https://job-medley.com/apl/1245964/"
     },
     {
       "city": "大津市",
@@ -270,56 +320,6 @@
       "pay_min": 1136,
       "pay_max": 1136,
       "source_url": "https://job-medley.com/apl/360012/"
-    },
-    {
-      "city": "大津市",
-      "facility": "放課後等デイサービスまるさんかくしかくの児童指導員求人",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1136,
-      "pay_max": 1500,
-      "source_url": "https://job-medley.com/apl/1411727/"
-    },
-    {
-      "city": "大津市",
-      "facility": "放課後等デイサービスまるさんかくしかくぜぜの児童指導員/指導員求人（パート・バイト）",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1200,
-      "pay_max": 1500,
-      "source_url": "https://job-medley.com/apl/1659675/"
-    },
-    {
-      "city": "大津市",
-      "facility": "放課後等デイサービス シーズステップ 2nd BASE【2026年04月オープン】の児童指導員/指導員求人（パート・バイト）",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1136,
-      "pay_max": 1300,
-      "source_url": "https://job-medley.com/apl/1557909/"
-    },
-    {
-      "city": "大津市",
-      "facility": "放課後等デイサービス シーズステップの児童指導員/指導員求人（パート・バイト）",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1136,
-      "pay_max": 1300,
-      "source_url": "https://job-medley.com/apl/1071765/"
-    },
-    {
-      "city": "大津市",
-      "facility": "放課後等デイサービスセンターこころねくろづの児童指導員/指導員求人（パート・バイト）",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1200,
-      "pay_max": 1200,
-      "source_url": "https://job-medley.com/apl/1245964/"
     },
     {
       "city": "大津市",
@@ -553,6 +553,16 @@
     },
     {
       "city": "大津市",
+      "facility": "ポキポキ堂の理学療法士求人（正職員）",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 200000,
+      "pay_max": 500000,
+      "source_url": "https://job-medley.com/pt/374810/"
+    },
+    {
+      "city": "大津市",
       "facility": "ぐらんしーるデイサービスセンターの機能訓練指導員求人",
       "role": "専門職員",
       "employment": "正職員",
@@ -670,16 +680,6 @@
       "pay_min": 250000,
       "pay_max": 250000,
       "source_url": "https://job-medley.com/pt/1116316/"
-    },
-    {
-      "city": "大津市",
-      "facility": "ポキポキ堂の理学療法士求人（正職員）",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 200000,
-      "pay_max": 500000,
-      "source_url": "https://job-medley.com/pt/374810/"
     },
     {
       "city": "大津市",
@@ -823,6 +823,16 @@
     },
     {
       "city": "大津市",
+      "facility": "ポキポキ堂の理学療法士求人（パート・バイト）",
+      "role": "専門職員",
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1136,
+      "pay_max": 2500,
+      "source_url": "https://job-medley.com/pt/374846/"
+    },
+    {
+      "city": "大津市",
       "facility": "ぐらんしーるデイサービスセンターの機能訓練指導員求人",
       "role": "専門職員",
       "employment": "パート",
@@ -840,16 +850,6 @@
       "pay_min": 1800,
       "pay_max": 2000,
       "source_url": "https://job-medley.com/pt/1033377/"
-    },
-    {
-      "city": "大津市",
-      "facility": "訪問看護リハビリステーション イーライフナーシング大津の理学療法士求人（パート・バイト）",
-      "role": "専門職員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1500,
-      "pay_max": 2025,
-      "source_url": "https://job-medley.com/pt/1611153/"
     },
     {
       "city": "大津市",
@@ -933,6 +933,16 @@
     },
     {
       "city": "大津市",
+      "facility": "介護老人保健施設日和の里の言語聴覚士求人",
+      "role": "専門職員",
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1270,
+      "pay_max": 1580,
+      "source_url": "https://job-medley.com/st/981595/"
+    },
+    {
+      "city": "大津市",
       "facility": "日本リハビリ訪問看護ステーションの言語聴覚士求人（パート・バイト）",
       "role": "専門職員",
       "employment": "パート",
@@ -1003,16 +1013,6 @@
     },
     {
       "city": "大津市",
-      "facility": "介護老人保健施設日和の里の言語聴覚士求人",
-      "role": "専門職員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1270,
-      "pay_max": 1580,
-      "source_url": "https://job-medley.com/st/981595/"
-    },
-    {
-      "city": "大津市",
       "facility": "放課後等デイサービスぐっどらいふの公認心理師/臨床心理士求人",
       "role": "専門職員",
       "employment": "正職員",
@@ -1020,16 +1020,6 @@
       "pay_min": 225000,
       "pay_max": 240000,
       "source_url": "https://job-medley.com/cp/678735/"
-    },
-    {
-      "city": "草津市",
-      "facility": "コペルプラス草津教室の児童発達支援管理責任者求人",
-      "role": "児発管",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 380000,
-      "pay_max": 380000,
-      "source_url": "https://job-medley.com/nm/1294162/"
     },
     {
       "city": "草津市",
@@ -1053,23 +1043,63 @@
     },
     {
       "city": "草津市",
-      "facility": "スパーク草津店の児童指導員/指導員求人（正職員）",
+      "facility": "コペルプラス草津教室の児童発達支援管理責任者求人",
       "role": "児発管",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 380000,
+      "pay_max": 380000,
+      "source_url": "https://job-medley.com/nm/1294162/"
+    },
+    {
+      "city": "草津市",
+      "facility": "こどもサポート教室「きらり」草津駅前校第2の児童指導員/指導員求人",
+      "role": "児発管",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 219380,
+      "pay_max": 219380,
+      "source_url": "https://job-medley.com/apl/1652322/"
+    },
+    {
+      "city": "草津市",
+      "facility": "こどもサポート教室「きらり」草津駅前校の児童指導員/指導員求人（正職員）",
+      "role": "児発管",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 219380,
+      "pay_max": 219380,
+      "source_url": "https://job-medley.com/apl/1042417/"
+    },
+    {
+      "city": "草津市",
+      "facility": "プティット草津ルームの児童指導員/指導員求人（正職員）",
+      "role": "児童指導員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 172000,
+      "pay_max": 293500,
+      "source_url": "https://job-medley.com/apl/769177/"
+    },
+    {
+      "city": "草津市",
+      "facility": "放課後等デイサービスセンターこころねの児童指導員求人",
+      "role": "児童指導員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 210000,
+      "pay_max": 210000,
+      "source_url": "https://job-medley.com/apl/1237278/"
+    },
+    {
+      "city": "草津市",
+      "facility": "スパーク草津店の児童指導員/指導員求人（正職員）",
+      "role": "児童指導員",
       "employment": "正職員",
       "pay_type": "月給",
       "pay_min": 255000,
       "pay_max": 265000,
       "source_url": "https://job-medley.com/apl/562783/"
-    },
-    {
-      "city": "草津市",
-      "facility": "ジュニアスペースらいぶ草津アネックスの児童指導員/指導員求人（正職員）",
-      "role": "児発管",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 262000,
-      "pay_max": 300000,
-      "source_url": "https://job-medley.com/apl/375575/"
     },
     {
       "city": "草津市",
@@ -1083,6 +1113,16 @@
     },
     {
       "city": "草津市",
+      "facility": "ジュニアスペースらいぶ草津アネックスの児童指導員/指導員求人（正職員）",
+      "role": "児童指導員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 262000,
+      "pay_max": 300000,
+      "source_url": "https://job-medley.com/apl/375575/"
+    },
+    {
+      "city": "草津市",
       "facility": "コペルプラス草津教室の児童指導員/指導員求人",
       "role": "児童指導員",
       "employment": "正職員",
@@ -1090,26 +1130,6 @@
       "pay_min": 220000,
       "pay_max": 220000,
       "source_url": "https://job-medley.com/apl/1294164/"
-    },
-    {
-      "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校第2の児童指導員/指導員求人",
-      "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 219380,
-      "pay_max": 219380,
-      "source_url": "https://job-medley.com/apl/1652322/"
-    },
-    {
-      "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校の児童指導員/指導員求人（正職員）",
-      "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 219380,
-      "pay_max": 219380,
-      "source_url": "https://job-medley.com/apl/1042417/"
     },
     {
       "city": "草津市",
@@ -1143,23 +1163,23 @@
     },
     {
       "city": "草津市",
-      "facility": "プティット草津ルームの児童指導員/指導員求人（正職員）",
+      "facility": "プティット草津ルームの児童指導員/指導員求人（パート・バイト）",
       "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 172000,
-      "pay_max": 293500,
-      "source_url": "https://job-medley.com/apl/769177/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1136,
+      "pay_max": 1189,
+      "source_url": "https://job-medley.com/apl/839185/"
     },
     {
       "city": "草津市",
-      "facility": "放課後等デイサービスセンターこころねの児童指導員求人",
+      "facility": "放課後等デイサービスセンターこころねの児童指導員/指導員求人（パート・バイト）",
       "role": "児童指導員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 210000,
-      "pay_max": 210000,
-      "source_url": "https://job-medley.com/apl/1237278/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1200,
+      "pay_max": 1200,
+      "source_url": "https://job-medley.com/apl/1245953/"
     },
     {
       "city": "草津市",
@@ -1233,23 +1253,43 @@
     },
     {
       "city": "草津市",
-      "facility": "プティット草津ルームの児童指導員/指導員求人（パート・バイト）",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1136,
-      "pay_max": 1189,
-      "source_url": "https://job-medley.com/apl/839185/"
+      "facility": "リニエ訪問看護ステーション草津の作業療法士求人",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 280000,
+      "pay_max": 280000,
+      "source_url": "https://job-medley.com/ot/1625283/"
     },
     {
       "city": "草津市",
-      "facility": "放課後等デイサービスセンターこころねの児童指導員/指導員求人（パート・バイト）",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1200,
-      "pay_max": 1200,
-      "source_url": "https://job-medley.com/apl/1245953/"
+      "facility": "こどもサポート教室「きらり」草津駅前校第2の作業療法士求人",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 232120,
+      "pay_max": 232120,
+      "source_url": "https://job-medley.com/ot/1652356/"
+    },
+    {
+      "city": "草津市",
+      "facility": "こどもサポート教室「きらり」草津駅前校の作業療法士求人",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 232120,
+      "pay_max": 232120,
+      "source_url": "https://job-medley.com/ot/1187583/"
+    },
+    {
+      "city": "草津市",
+      "facility": "プティット草津ルームの作業療法士求人（正職員）",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 172000,
+      "pay_max": 293500,
+      "source_url": "https://job-medley.com/ot/1759110/"
     },
     {
       "city": "草津市",
@@ -1293,16 +1333,6 @@
     },
     {
       "city": "草津市",
-      "facility": "リニエ訪問看護ステーション草津の作業療法士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 280000,
-      "pay_max": 280000,
-      "source_url": "https://job-medley.com/ot/1625283/"
-    },
-    {
-      "city": "草津市",
       "facility": "コペルプラス草津教室の指導員求人",
       "role": "専門職員",
       "employment": "正職員",
@@ -1310,26 +1340,6 @@
       "pay_min": 255000,
       "pay_max": 255000,
       "source_url": "https://job-medley.com/ot/1294167/"
-    },
-    {
-      "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校第2の作業療法士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 232120,
-      "pay_max": 232120,
-      "source_url": "https://job-medley.com/ot/1652356/"
-    },
-    {
-      "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校の作業療法士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 232120,
-      "pay_max": 232120,
-      "source_url": "https://job-medley.com/ot/1187583/"
     },
     {
       "city": "草津市",
@@ -1353,13 +1363,13 @@
     },
     {
       "city": "草津市",
-      "facility": "プティット草津ルームの作業療法士求人（正職員）",
+      "facility": "プティット草津ルームの作業療法士求人（パート・バイト）",
       "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 172000,
-      "pay_max": 293500,
-      "source_url": "https://job-medley.com/ot/1759110/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1154,
+      "pay_max": 1334,
+      "source_url": "https://job-medley.com/ot/1759085/"
     },
     {
       "city": "草津市",
@@ -1423,13 +1433,43 @@
     },
     {
       "city": "草津市",
-      "facility": "プティット草津ルームの作業療法士求人（パート・バイト）",
+      "facility": "リニエ訪問看護ステーション草津の理学療法士求人",
       "role": "専門職員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1154,
-      "pay_max": 1334,
-      "source_url": "https://job-medley.com/ot/1759085/"
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 280000,
+      "pay_max": 280000,
+      "source_url": "https://job-medley.com/pt/1619278/"
+    },
+    {
+      "city": "草津市",
+      "facility": "こどもサポート教室「きらり」草津駅前校第2の理学療法士求人",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 232120,
+      "pay_max": 232120,
+      "source_url": "https://job-medley.com/pt/1652386/"
+    },
+    {
+      "city": "草津市",
+      "facility": "こどもサポート教室「きらり」草津駅前校の理学療法士求人",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 232120,
+      "pay_max": 232120,
+      "source_url": "https://job-medley.com/pt/1187771/"
+    },
+    {
+      "city": "草津市",
+      "facility": "医療・介護保険事業所ライフパートナーの理学療法士訪問リハビリスタッフ求人",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 290000,
+      "pay_max": 335000,
+      "source_url": "https://job-medley.com/pt/790068/"
     },
     {
       "city": "草津市",
@@ -1483,16 +1523,6 @@
     },
     {
       "city": "草津市",
-      "facility": "リニエ訪問看護ステーション草津の理学療法士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 280000,
-      "pay_max": 280000,
-      "source_url": "https://job-medley.com/pt/1619278/"
-    },
-    {
-      "city": "草津市",
       "facility": "コペルプラス草津教室の指導員求人",
       "role": "専門職員",
       "employment": "正職員",
@@ -1500,26 +1530,6 @@
       "pay_min": 255000,
       "pay_max": 255000,
       "source_url": "https://job-medley.com/pt/1294166/"
-    },
-    {
-      "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校第2の理学療法士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 232120,
-      "pay_max": 232120,
-      "source_url": "https://job-medley.com/pt/1652386/"
-    },
-    {
-      "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校の理学療法士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 232120,
-      "pay_max": 232120,
-      "source_url": "https://job-medley.com/pt/1187771/"
     },
     {
       "city": "草津市",
@@ -1540,6 +1550,26 @@
       "pay_min": 237000,
       "pay_max": 245000,
       "source_url": "https://job-medley.com/pt/1767292/"
+    },
+    {
+      "city": "草津市",
+      "facility": "訪問看護ハートケアしがの理学療法士求人",
+      "role": "専門職員",
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1800,
+      "pay_max": 2000,
+      "source_url": "https://job-medley.com/pt/1422012/"
+    },
+    {
+      "city": "草津市",
+      "facility": "デイサービスかえでの機能訓練指導員求人",
+      "role": "専門職員",
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1710,
+      "pay_max": 1710,
+      "source_url": "https://job-medley.com/pt/1746913/"
     },
     {
       "city": "草津市",
@@ -1569,7 +1599,7 @@
       "pay_type": "時給",
       "pay_min": 1500,
       "pay_max": 1500,
-      "source_url": "https://job-medley.com/pt/1464881/"
+      "source_url": "https://job-medley.com/pt/1529596/"
     },
     {
       "city": "草津市",
@@ -1579,7 +1609,7 @@
       "pay_type": "時給",
       "pay_min": 1500,
       "pay_max": 1500,
-      "source_url": "https://job-medley.com/pt/1529596/"
+      "source_url": "https://job-medley.com/pt/1464881/"
     },
     {
       "city": "草津市",
@@ -1603,23 +1633,33 @@
     },
     {
       "city": "草津市",
-      "facility": "訪問看護ハートケアしがの理学療法士求人",
+      "facility": "こどもサポート教室「きらり」草津駅前校第2の言語聴覚士求人",
       "role": "専門職員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1800,
-      "pay_max": 2000,
-      "source_url": "https://job-medley.com/pt/1422012/"
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 232120,
+      "pay_max": 232120,
+      "source_url": "https://job-medley.com/st/1652419/"
     },
     {
       "city": "草津市",
-      "facility": "デイサービスかえでの機能訓練指導員求人",
+      "facility": "こどもサポート教室「きらり」草津駅前校の言語聴覚士求人",
       "role": "専門職員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1710,
-      "pay_max": 1710,
-      "source_url": "https://job-medley.com/pt/1746913/"
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 232120,
+      "pay_max": 232120,
+      "source_url": "https://job-medley.com/st/1187959/"
+    },
+    {
+      "city": "草津市",
+      "facility": "プティット草津ルームの言語聴覚士求人（正職員）",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 172000,
+      "pay_max": 293500,
+      "source_url": "https://job-medley.com/st/1759106/"
     },
     {
       "city": "草津市",
@@ -1643,26 +1683,6 @@
     },
     {
       "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校第2の言語聴覚士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 232120,
-      "pay_max": 232120,
-      "source_url": "https://job-medley.com/st/1652419/"
-    },
-    {
-      "city": "草津市",
-      "facility": "こどもサポート教室「きらり」草津駅前校の言語聴覚士求人",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 232120,
-      "pay_max": 232120,
-      "source_url": "https://job-medley.com/st/1187959/"
-    },
-    {
-      "city": "草津市",
       "facility": "リニエプラッツ草津の言語聴覚士求人（正職員）",
       "role": "専門職員",
       "employment": "正職員",
@@ -1683,26 +1703,6 @@
     },
     {
       "city": "草津市",
-      "facility": "プティット草津ルームの言語聴覚士求人（正職員）",
-      "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 172000,
-      "pay_max": 293500,
-      "source_url": "https://job-medley.com/st/1759106/"
-    },
-    {
-      "city": "草津市",
-      "facility": "買いもんデイミナクサの機能訓練指導員求人",
-      "role": "専門職員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1300,
-      "pay_max": 1500,
-      "source_url": "https://job-medley.com/st/1767300/"
-    },
-    {
-      "city": "草津市",
       "facility": "プティット草津ルームの言語聴覚士求人（パート・バイト）",
       "role": "専門職員",
       "employment": "パート",
@@ -1713,13 +1713,13 @@
     },
     {
       "city": "草津市",
-      "facility": "コペルプラス草津教室の指導員求人",
+      "facility": "買いもんデイミナクサの機能訓練指導員求人",
       "role": "専門職員",
-      "employment": "正職員",
-      "pay_type": "月給",
-      "pay_min": 255000,
-      "pay_max": 255000,
-      "source_url": "https://job-medley.com/cp/1294169/"
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1300,
+      "pay_max": 1500,
+      "source_url": "https://job-medley.com/st/1767300/"
     },
     {
       "city": "草津市",
@@ -1740,6 +1740,16 @@
       "pay_min": 232120,
       "pay_max": 232120,
       "source_url": "https://job-medley.com/cp/1188147/"
+    },
+    {
+      "city": "草津市",
+      "facility": "コペルプラス草津教室の指導員求人",
+      "role": "専門職員",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 255000,
+      "pay_max": 255000,
+      "source_url": "https://job-medley.com/cp/1294169/"
     },
     {
       "city": "草津市",
@@ -1803,6 +1813,16 @@
     },
     {
       "city": "守山市",
+      "facility": "放課後等デイサービス マザーズ守山の児童指導員求人",
+      "role": "児発管",
+      "employment": "正職員",
+      "pay_type": "月給",
+      "pay_min": 258240,
+      "pay_max": 288170,
+      "source_url": "https://job-medley.com/apl/945221/"
+    },
+    {
+      "city": "守山市",
       "facility": "ジュニアスペース・らいぶ守山の児童指導員/指導員求人（正職員）",
       "role": "児発管",
       "employment": "正職員",
@@ -1814,7 +1834,7 @@
     {
       "city": "守山市",
       "facility": "すくすく広場だいちの児童指導員/指導員求人",
-      "role": "児発管",
+      "role": "児童指導員",
       "employment": "正職員",
       "pay_type": "月給",
       "pay_min": 220000,
@@ -1863,6 +1883,16 @@
     },
     {
       "city": "守山市",
+      "facility": "放課後等デイサービス マザーズ守山の児童指導員（療育・学習補助）求人",
+      "role": "児童指導員",
+      "employment": "パート",
+      "pay_type": "時給",
+      "pay_min": 1400,
+      "pay_max": 1500,
+      "source_url": "https://job-medley.com/apl/1002418/"
+    },
+    {
+      "city": "守山市",
       "facility": "成基の療育教室 ゴールフリーB5守山教室の児童指導員求人",
       "role": "児童指導員",
       "employment": "パート",
@@ -1880,16 +1910,6 @@
       "pay_min": 1330,
       "pay_max": 1360,
       "source_url": "https://job-medley.com/apl/1065763/"
-    },
-    {
-      "city": "守山市",
-      "facility": "放課後等デイサービス マザーズ守山の児童指導員（療育・学習補助）求人",
-      "role": "児童指導員",
-      "employment": "パート",
-      "pay_type": "時給",
-      "pay_min": 1400,
-      "pay_max": 1500,
-      "source_url": "https://job-medley.com/apl/1002418/"
     },
     {
       "city": "守山市",
@@ -2266,21 +2286,21 @@
     "monthly": [
       {
         "n": 15,
-        "avg": 277976.0,
-        "min": 210000,
+        "avg": 271707.0,
+        "min": 200000,
         "max": 380000,
         "role": "児発管"
       },
       {
-        "n": 24,
-        "avg": 231144.16666666666,
+        "n": 25,
+        "avg": 236388.0,
         "min": 172000,
         "max": 350000,
         "role": "児童指導員"
       },
       {
-        "n": 96,
-        "avg": 271858.15625,
+        "n": 97,
+        "avg": 272277.1443298969,
         "min": 172000,
         "max": 500000,
         "role": "専門職員"
@@ -2296,7 +2316,7 @@
       },
       {
         "n": 57,
-        "avg": 1618.5526315789473,
+        "avg": 1619.5263157894738,
         "min": 1136,
         "max": 3000,
         "role": "専門職員"
@@ -2312,14 +2332,14 @@
       },
       {
         "n": 9,
-        "avg": 232301.11111111112,
+        "avg": 243661.11111111112,
         "min": 172000,
         "max": 300000,
         "city": "草津市"
       },
       {
-        "n": 4,
-        "avg": 239812.5,
+        "n": 5,
+        "avg": 243850.0,
         "min": 195500,
         "max": 312000,
         "city": "守山市"
